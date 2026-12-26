@@ -1,0 +1,17 @@
+{
+  "name": "Delivery Kalesh in Patna",
+  "short_name": "Kalesh Patna",
+  "description": "Patna ke delivery partner bano: order uthao, kalesh karo, time pe pahunchao.",
+  "lang": "hi-Latn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#dc2f1e",
+  "theme_color": "#17120f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
