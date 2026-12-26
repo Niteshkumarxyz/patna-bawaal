@@ -2,7 +2,7 @@
 
 **Order uthao. Kalesh karo. Paisa kamao.** A free 3D delivery game on the real roads of Patna, for phone and laptop.
 
-**Play: https://niteshkumarxyz.github.io/patna-bawaal/**
+**Play: https://niteshkumarxyz.github.io/delivery-kalesh/**
 
 ![Delivery Kalesh in Patna](og.jpg)
 
